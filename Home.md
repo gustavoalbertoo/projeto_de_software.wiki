@@ -34,5 +34,7 @@ https://github.com/gustavoalbertoo/projeto_de_software/blob/main/Prot%C3%B3tipo%
 ### Classes Selecionadas para o Diagrama (print da tabela criada no Word)
 <img width="896" height="504" alt="Diagrama de Classes" src="https://github.com/user-attachments/assets/a66ec36a-c80c-43ba-b856-6b1c107c40c7" />
 
+### Diagrama de Classes 
+<img width="4890" height="2564" alt="Diagrama_de_Classes_MinhaRefeicao" src="https://github.com/user-attachments/assets/9038be27-a731-4916-bf12-944a932feb01" />
 
 
