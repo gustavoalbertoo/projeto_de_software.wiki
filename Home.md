@@ -2,14 +2,17 @@
 
 ## Participantes:
 
+Turma: 04P
+
 Nome: Gustavo Rodrigues Alberto   
 RA: 10738010
 
-Nome: Gabriel Mello Aristides
+Nome: Gabriel Mello Aristides   
 RA: 10736402
 
 ## Protótipo (Sequencia de Telas)
 ### Link para download do PDF: 
+https://github.com/gustavoalbertoo/projeto_de_software/blob/main/Prot%C3%B3tipo%20(Sequencia%20de%20Telas).pdf
 
 ### Slides em formato PNG para visualização rápida:
 <img width="1280" height="720" alt="Slide1" src="https://github.com/user-attachments/assets/a3b37dfd-9872-4e53-8118-5fdc8cf0dbb6" />
@@ -26,6 +29,10 @@ RA: 10736402
 <img width="1280" height="720" alt="Slide12" src="https://github.com/user-attachments/assets/34b9b5a0-22f0-4c7e-9a24-a79bed64666d" />
 <img width="1280" height="720" alt="Slide13" src="https://github.com/user-attachments/assets/aa6772f9-5bb4-4561-b354-cf6f7b476876" />
 
+## Lista de Classes Candidatas
+
+### Classes Selecionadas para o Diagrama (print da tabela criada no Word)
+<img width="1611" height="690" alt="Diagrama de Classes" src="https://github.com/user-attachments/assets/a66ec36a-c80c-43ba-b856-6b1c107c40c7" />
 
 
 
