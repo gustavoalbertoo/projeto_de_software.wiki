@@ -15,7 +15,7 @@ RA: 10736402
 https://github.com/gustavoalbertoo/projeto_de_software/blob/main/Prot%C3%B3tipo%20(Sequencia%20de%20Telas).pdf
 
 ### Slides em formato PNG para visualização rápida:
-<img width="1920" height="1080" alt="Slide1" src="https://github.com/user-attachments/assets/a3b37dfd-9872-4e53-8118-5fdc8cf0dbb6" />
+<img width="896" height="504" alt="Slide1" src="https://github.com/user-attachments/assets/a3b37dfd-9872-4e53-8118-5fdc8cf0dbb6" />
 <img width="1920" height="1080" alt="Slide2" src="https://github.com/user-attachments/assets/7dd2a7ec-bd7b-4f0e-b3b9-d25b9d6c6ab6" />
 <img width="1920" height="1080" alt="Slide3" src="https://github.com/user-attachments/assets/dc767c1b-c62e-413a-b938-855823179bb2" />
 <img width="1280" height="720" alt="Slide4" src="https://github.com/user-attachments/assets/8067fe7e-20ab-4925-a2c4-42883cbf034a" />
