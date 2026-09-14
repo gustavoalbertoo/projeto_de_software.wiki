@@ -32,7 +32,7 @@ https://github.com/gustavoalbertoo/projeto_de_software/blob/main/Prot%C3%B3tipo%
 ## Lista de Classes Candidatas
 
 ### Classes Selecionadas para o Diagrama (print da tabela criada no Word)
-<img width="1611" height="690" alt="Diagrama de Classes" src="https://github.com/user-attachments/assets/a66ec36a-c80c-43ba-b856-6b1c107c40c7" />
+<img width="1280" height="720" alt="Diagrama de Classes" src="https://github.com/user-attachments/assets/a66ec36a-c80c-43ba-b856-6b1c107c40c7" />
 
 
 
