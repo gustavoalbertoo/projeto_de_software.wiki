@@ -10,6 +10,8 @@ RA: 10738010
 Nome: Gabriel Mello Aristides   
 RA: 10736402
 
+## Link para vídeo explicativo:
+
 ## Protótipo (Sequencia de Telas)
 ### Link para download do PDF: 
 https://github.com/gustavoalbertoo/projeto_de_software/blob/main/Prot%C3%B3tipo%20(Sequencia%20de%20Telas).pdf
