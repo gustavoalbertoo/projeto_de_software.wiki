@@ -33,7 +33,21 @@ https://github.com/gustavoalbertoo/projeto_de_software/blob/main/Prot%C3%B3tipo%
 
 ## Lista de Classes Candidatas
 
-### Classes Selecionadas para o Diagrama (print da tabela criada no Word)
-<img width="896" height="504" alt="image" src="https://github.com/user-attachments/assets/79b0ceb0-d926-48fb-8331-6169b5fd9513" />
-
-
+### Classes Selecionadas para o Diagrama:
+| Classe | Descrição |
+|---|---|
+| Assinante | Cliente que contrata o plano de refeições e realiza a autenticação por celular. |
+| PreferenciaAlimentar | Restrição alimentar informada pelo Assinante (tradicional, vegetariana, sem lactose). |
+| PlanoAssinatura | Define quantidade de refeições, periodicidade e valor da assinatura. |
+| Assinatura | Contrato ativo que liga Assinante, Plano, Endereço, Pedido e Pagamento; concentra o status e o número de protocolo. |
+| EnderecoEntrega | Local de entrega das marmitas informado pelo Assinante. |
+| Pedido | Conjunto de itens de cardápio escolhidos em uma assinatura. |
+| ItemPedido | Liga o Pedido a um ItemCardapio, registrando a quantidade escolhida de cada item. |
+| Cardapio | Conjunto de itens disponíveis para seleção em determinada semana. |
+| ItemCardapio | Generalização de PratoPrincipal, Acompanhamento e Sobremesa (nome, descrição, calorias). |
+| PratoPrincipal | Prato principal disponível no cardápio. |
+| Acompanhamento | Acompanhamento disponível no cardápio. |
+| Sobremesa | Sobremesa disponível no cardápio. |
+| Pagamento | Transação de cobrança da assinatura, incluindo autorização junto à operadora. |
+| CartaoCredito | Meio de pagamento informado pelo Assinante. |
+| OperadoraCartaoCredito | Ator secundário responsável por autorizar o pagamento do cartão de crédito. |
