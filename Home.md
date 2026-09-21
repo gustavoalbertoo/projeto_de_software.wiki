@@ -1,8 +1,7 @@
 # N1 - Entrega 1 - Sequencia de Telas e Lista de Classes Candidatas Identificadas
-
-## Participantes:
-
 Turma: 04P
+
+## Participantes do grupo:
 
 Nome: Gustavo Rodrigues Alberto   
 RA: 10738010
